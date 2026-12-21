@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: escapeops-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: escapeops
+      POSTGRES_USER: escapeops
+      POSTGRES_PASSWORD: escapeops
+    volumes:
+      - escapeops_pgdata:/var/lib/postgresql/data
+
+volumes:
+  escapeops_pgdata:
